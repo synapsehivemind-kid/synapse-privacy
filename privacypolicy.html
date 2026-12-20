@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Privacy Policy for Synapse Browser, an Android web browser. Learn what data stays on your device, what third-party services may receive, and how to manage or delete your data.">
+
+  <meta name="theme-color" content="#f7f8fa">
+
+  <title>Privacy Policy | Synapse Browser</title>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --surface-soft: #f0f2f5;
+      --text: #20242b;
+      --muted: #626b78;
+      --heading: #171b22;
+      --border: #e1e5eb;
+      --accent: #3568b8;
+      --accent-hover: #244d8e;
+      --focus: #e39a25;
+      --shadow: 0 8px 30px rgba(20, 30, 45, 0.045);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111419;
+        --surface: #191e25;
+        --surface-soft: #222832;
+        --text: #dce1e8;
+        --muted: #a0aab7;
+        --heading: #f2f4f7;
+        --border: #303843;
+        --accent: #8ab4f8;
+        --accent-hover: #b4ceff;
+        --focus: #f4bd62;
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 4px;
+      border-radius: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 10;
+      padding: 10px 16px;
+      background: var(--surface);
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .page {
+      width: min(100% - 36px, 760px);
+      margin: 0 auto;
+      padding: 64px 0 48px;
+    }
+
+    header {
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--heading);
+      font-family:
+        "Segoe UI",
+        -apple-system,
+        BlinkMacSystemFont,
+        sans-serif;
+      letter-spacing: -0.035em;
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.1rem, 7vw, 3.2rem);
+      font-weight: 750;
+    }
+
+    .app-name {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      font-weight: 500;
+    }
+
+    .updated {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .summary {
+      margin: 28px 0 34px;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary h2 {
+      margin: 0 0 16px;
+      font-size: 1.1rem;
+      letter-spacing: -0.015em;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .summary-item {
+      padding: 12px;
+      background: var(--surface-soft);
+      border-radius: 8px;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--heading);
+      font-size: 0.92rem;
+    }
+
+    .summary-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+
+    .toc {
+      margin-bottom: 42px;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .toc h2 {
+      margin: 0 0 14px;
+      font-size: 1.1rem;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 22px;
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    .toc li {
+      margin: 5px 0;
+      padding-right: 8px;
+      break-inside: avoid;
+      font-size: 0.9rem;
+    }
+
+    .toc a {
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    main section {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 24px;
+    }
+
+    main section:first-child {
+      padding-top: 0;
+    }
+
+    main section:last-child {
+      border-bottom: none;
+    }
+
+    h2.section-title {
+      margin: 0 0 15px;
+      font-size: 1.55rem;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.08rem;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 16px;
+      padding-left: 23px;
+    }
+
+    li {
+      margin: 6px 0;
+      padding-left: 3px;
+    }
+
+    strong {
+      color: var(--heading);
+      font-weight: 650;
+    }
+
+    .note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 7px 7px 0;
+    }
+
+    .contact-card {
+      margin-top: 18px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .contact-card p + p {
+      margin-top: 8px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .page {
+        width: min(100% - 32px, 760px);
+        padding-top: 42px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .summary-item {
+        padding: 11px;
+      }
+
+      .toc ol {
+        columns: 1;
+      }
+
+      .summary,
+      .toc {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f4f4f4;
+        --text: #222222;
+        --muted: #555555;
+        --heading: #111111;
+        --border: #dddddd;
+        --accent: #222222;
+        --accent-hover: #222222;
+      }
+
+      body {
+        background: #ffffff;
+        color: #222222;
+        font-size: 11pt;
+      }
+
+      .page {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+      }
+
+      .summary,
+      .toc {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      main section {
+        break-inside: avoid;
+      }
+
+      footer {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">
+    Skip to privacy policy
+  </a>
+
+  <div class="page">
+
+    <header>
+      <p class="eyebrow">Synapse Browser</p>
+
+      <h1>Privacy Policy</h1>
+
+      <p class="app-name">
+        Privacy information for Synapse Browser
+      </p>
+
+      <p class="updated">
+        Last updated: December 20, 2026
+      </p>
+    </header>
+
+    <aside class="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Your privacy at a glance</h2>
+
+      <div class="summary-grid">
+
+        <div class="summary-item">
+          <strong>No accounts</strong>
+          <span>You do not need to create an account.</span>
+        </div>
+
+        <div class="summary-item">
+          <strong>No data selling</strong>
+          <span>We do not sell your personal data.</span>
+        </div>
+
+        <div class="summary-item">
+          <strong>Device storage</strong>
+          <span>Your browser data is stored locally on your device.</span>
+        </div>
+
+        <div class="summary-item">
+          <strong>You control deletion</strong>
+          <span>You can clear your data or uninstall the app.</span>
+        </div>
+
+      </div>
+    </aside>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+
+      <ol>
+        <li><a href="#summary">Short summary</a></li>
+        <li><a href="#device-data">Data stored on your device</a></li>
+        <li><a href="#collection">Data we collect</a></li>
+        <li><a href="#third-parties">Third-party services</a></li>
+        <li><a href="#permissions">Permissions and why</a></li>
+        <li><a href="#blocking">Ad blocking and video detection</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#choices">Your choices and data deletion</a></li>
+        <li><a href="#opensource">Open source</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <main id="main-content">
+
+      <section id="summary">
+        <h2 class="section-title">1. Short summary</h2>
+
+        <p>
+          Synapse Browser is an Android web browser built on open-source
+          Mozilla Firefox and GeckoView code.
+        </p>
+
+        <p>
+          We designed the app so that your browsing information is stored
+          on your device. We do not require user accounts, operate servers
+          that collect your browsing data, or sell your data.
+        </p>
+
+        <p>
+          When you browse the web, interact with websites, use search
+          engines, install extensions, or enable certain optional features,
+          information may be shared with the relevant third-party services.
+          These interactions are explained below.
+        </p>
+      </section>
+
+      <section id="device-data">
+        <h2 class="section-title">2. Data stored on your device</h2>
+
+        <p>
+          Synapse Browser stores browser information locally on your
+          Android device to provide its normal features.
+        </p>
+
+        <p>This information includes:</p>
+
+        <ul>
+          <li><strong>Browsing history:</strong> Records of websites you visit.</li>
+          <li><strong>Bookmarks:</strong> Websites you choose to save.</li>
+          <li><strong>Tabs:</strong> Information about your open browser tabs.</li>
+          <li><strong>Cookies:</strong> Website data used to maintain website sessions and preferences.</li>
+          <li><strong>Cache:</strong> Temporary website files that help pages load.</li>
+          <li><strong>Downloads:</strong> Files you download through the browser.</li>
+          <li><strong>Settings:</strong> Your browser preferences and configurations.</li>
+          <li><strong>Extension data:</strong> Information used by installed browser extensions.</li>
+        </ul>
+
+        <p>
+          This information is stored on your device rather than in a
+          browsing-history database operated by the Synapse developer team.
+        </p>
+
+        <p>
+          Websites and extensions you use may separately handle information
+          according to their own privacy policies.
+        </p>
+      </section>
+
+      <section id="collection">
+        <h2 class="section-title">3. Data we collect</h2>
+
+        <p>
+          The Synapse developer team does not operate servers that collect
+          your browsing history or other browser activity.
+        </p>
+
+        <p>
+          We do not require accounts, and we do not sell your data.
+        </p>
+
+        <p>
+          Synapse Browser may offer optional technical and crash data
+          reporting to Mozilla. This reporting can be turned off in the
+          browser settings.
+        </p>
+
+        <p>
+          If you enable this reporting, the relevant technical or crash
+          information may be sent to Mozilla rather than being collected
+          by Synapse developer-operated browsing servers.
+        </p>
+
+        <p>
+          Information you provide directly to websites or other third-party
+          services is handled by those services, not by this privacy policy.
+        </p>
+      </section>
+
+      <section id="third-parties">
+        <h2 class="section-title">4. Third-party services</h2>
+
+        <p>
+          Some browser features communicate with third-party services.
+          These services may receive information when you use them.
+        </p>
+
+        <h3>Websites you visit</h3>
+
+        <p>
+          When you open a website, that website may receive information
+          such as your IP address, browser information, cookies, and
+          information you choose to submit.
+        </p>
+
+        <h3>Search engines</h3>
+
+        <p>
+          When you search using a search engine you have chosen, your
+          search request is sent to that search engine. Its privacy
+          practices apply to the information it receives.
+        </p>
+
+        <h3>Mozilla Add-ons</h3>
+
+        <p>
+          The browser may communicate with addons.mozilla.org when you
+          browse or obtain browser extensions.
+        </p>
+
+        <h3>Safe browsing checks</h3>
+
+        <p>
+          Safe browsing checks may communicate with the relevant service
+          to check website safety. Information needed for these checks
+          may be shared with that service.
+        </p>
+
+        <h3>Mozilla technical and crash reporting</h3>
+
+        <p>
+          Optional technical and crash data may be sent to Mozilla when
+          reporting is enabled. You can turn this option off in the
+          browser settings.
+        </p>
+
+        <div class="note">
+          <p>
+            <strong>Important:</strong> Third-party services have their
+            own privacy policies and data practices. The Synapse developer
+            team does not control how those services handle information
+            they receive.
+          </p>
+        </div>
+      </section>
+
+      <section id="permissions">
+        <h2 class="section-title">5. Permissions and why we use them</h2>
+
+        <p>
+          Synapse Browser uses Android permissions to provide browser
+          functionality.
+        </p>
+
+        <ul>
+          <li>
+            <strong>Internet:</strong>
+            Allows the browser to load websites and communicate with
+            online services.
+          </li>
+
+          <li>
+            <strong>Notifications:</strong>
+            Supports browser notifications and relevant foreground
+            service notifications.
+          </li>
+
+          <li>
+            <strong>Foreground service (media playback):</strong>
+            Supports background audio playback while the browser is
+            not in the foreground.
+          </li>
+
+          <li>
+            <strong>Storage and downloads:</strong>
+            Supports downloading and saving files on your device.
+          </li>
+
+          <li>
+            <strong>Camera:</strong>
+            Available to websites when a website requests camera access
+            and you allow it.
+          </li>
+
+          <li>
+            <strong>Microphone:</strong>
+            Available to websites when a website requests microphone
+            access and you allow it.
+          </li>
+
+          <li>
+            <strong>Location:</strong>
+            Available to websites when a website requests location
+            access and you allow it.
+          </li>
+        </ul>
+
+        <p>
+          Camera, microphone, and location access are not automatically
+          granted to websites. The website must request access, and you
+          must allow the request.
+        </p>
+      </section>
+
+      <section id="blocking">
+        <h2 class="section-title">6. Ad blocking and video detection</h2>
+
+        <p>
+          Synapse Browser includes a built-in ad blocker and video
+          detection functionality.
+        </p>
+
+        <p>
+          These features run locally on your Android device. They are
+          designed to process relevant browsing content on the device
+          rather than sending that content to a Synapse-operated server.
+        </p>
+
+        <p>
+          The browser's video detection functionality helps identify
+          video content while browsing.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2 class="section-title">7. Children's privacy</h2>
+
+        <p>
+          Synapse Browser is not directed to children under the age of 13.
+        </p>
+
+        <p>
+          We do not require users to create accounts or submit personal
+          information to the Synapse developer team to use the browser.
+        </p>
+      </section>
+
+      <section id="choices">
+        <h2 class="section-title">8. Your choices and data deletion</h2>
+
+        <p>
+          You control the browser information stored locally on your
+          device.
+        </p>
+
+        <h3>Clear your browser data</h3>
+
+        <p>
+          You can clear locally stored browser data through the app's
+          settings. This includes browser information such as history,
+          cookies, cache, and other available data-clearing options.
+        </p>
+
+        <h3>Turn off optional reporting</h3>
+
+        <p>
+          You can turn off optional technical and crash data reporting
+          to Mozilla through the browser settings.
+        </p>
+
+        <h3>Uninstall the app</h3>
+
+        <p>
+          You can uninstall Synapse Browser from your Android device.
+          There is no Synapse Browser user account that needs to be
+          deleted.
+        </p>
+
+        <div class="note">
+          <p>
+            <strong>Your control:</strong>
+            Clear your browser data in the app settings or uninstall
+            the app to remove its locally stored data. Files you have
+            downloaded may need to be managed separately.
+          </p>
+        </div>
+      </section>
+
+      <section id="opensource">
+        <h2 class="section-title">9. Open source</h2>
+
+        <p>
+          Synapse Browser is built on open-source Mozilla Firefox and
+          GeckoView code, which is available under the Mozilla Public
+          License 2.0 (MPL 2.0).
+        </p>
+
+        <p>
+          The use of this open-source code does not change the privacy
+          practices described in this policy.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2 class="section-title">10. Changes to this policy</h2>
+
+        <p>
+          We may update this Privacy Policy when the app's features,
+          data practices, or applicable requirements change.
+        </p>
+
+        <p>
+          When we make changes, we will update the policy and its
+          last updated date on this page.
+        </p>
+
+        <p>
+          We encourage you to review this page periodically to stay
+          informed about how Synapse Browser handles information.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">11. Contact</h2>
+
+        <p>
+          If you have questions about this Privacy Policy or the
+          privacy practices of Synapse Browser, you can contact
+          the Synapse developer team.
+        </p>
+
+        <div class="contact-card">
+          <p><strong>App:</strong> Synapse Browser</p>
+
+          <p><strong>Package:</strong> com.synapse.browser</p>
+
+          <p><strong>Developer:</strong> the Synapse developer team</p>
+
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:synapsebetasupport@gmail.com">synapsebetasupport@gmail.com</a>
+          </p>
+
+          <p>
+            <strong>Privacy questions:</strong>
+            <a href="mailto:synapsebetasupport@gmail.com">synapsebetasupport@gmail.com</a>
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>
+        Privacy Policy for Synapse Browser
+      </p>
+
+      <p>
+        © 2026 the Synapse developer team.
+      </p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
